@@ -11,16 +11,19 @@ https://docs.djangoproject.com/en/6.1/ref/settings/
 """
 
 from pathlib import Path
+import os
+from dotenv import load_dotenv
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
+load_dotenv(BASE_DIR.parent / ".env")
 
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-dum-v9tgdw28+w-(fif9dr8u^i$$(8o$2ng70=pa=1$0nq(s)%'
+SECRET_KEY = os.getenv("SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -122,6 +125,16 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 
+EMAIL_USE_TLS=True
+EMAIL_HOST=os.getenv("EMAIL_HOST", "smtp.gmail.com")
+EMAIL_PORT=587
+EMAIL_USE_TLS = True
+EMAIL_HOST_USER='suchithra.k92@gmail.com'
+EMAIL_HOST_PASSWORD='epqsgvjwirjrifsr'
+
+
+
+
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
 
@@ -131,9 +144,4 @@ MEDIA_ROOT = BASE_DIR / 'media'
 #     },
 # }
 
-EMAIL_USE_TLS=True
-EMAIL_HOST='smtp.gmail.com'
-EMAIL_PORT=587
-EMAIL_USE_TLS = True
-EMAIL_HOST_USER='suchithra.k92@gmail.com'
-EMAIL_HOST_PASSWORD='ysivcekrghwxznli'
+
