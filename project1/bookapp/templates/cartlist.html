@@ -1,0 +1,52 @@
+{% extends 'product_view.html' %}
+{% block shop %}
+<header class="py-3" style="background-color: black;">
+    <div class="container text-center text-white">
+        <h1 class="fw-bold">Shopping Cart</h1>
+        <p class="mb-0">Your Selected Products</p>
+    </div>
+</header>
+{% endblock %}
+{% block content %}
+<div class="container my-5">
+    {% for item in cart %}
+    <div class="card mb-2 shadow-sm border-0">
+        <div class="row g-0 align-items-center">
+            <!-- Product Image -->
+            <div class="col-md-3 text-center p-3">
+                <img src="{{item.product.image.url}}" class="img-fluid"
+                    style="height:380px; width:160px; object-fit:contain;">
+            </div>
+            <!-- Product Details -->
+            <div class="col-md-6">
+                <div class="card-body">
+                    <h5 class="fw-bold">
+                        {{item.product.product_name}}
+                    </h5>
+                    <p class="text-success mb-2">In Stock</p>
+                    <p class="mb-2">Price: ₹ {{item.product.price}}</p>
+                    <p class="mb-2">Quantity: {{item.quantity}}</p>
+                    <h5 class="fw-bold">Subtotal: ₹ {% widthratio item.product.price 1 item.quantity %}</h5>
+                </div>
+            </div>
+            <!-- Order Button -->
+            <div class="col-md-3 text-center p-3">
+                <a href="{% url 'placeorder_view' item.id %}" class="btn btn-warning w-100 mb-2">
+                    Place Order
+                </a>
+                <a href="{% url 'cartdelete_view' item.id %}" class="btn btn-outline-secondary w-100">
+                    Delete
+                </a>
+            </div>
+        </div>
+    </div>
+    {% empty %}
+    <div class="text-center p-5">
+        <h4>Your Cart is Empty!</h4>
+        <a href="{% url 'product_view' %}" class="btn btn-warning mt-3">
+            Continue Shopping
+        </a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

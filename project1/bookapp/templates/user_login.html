@@ -1,0 +1,38 @@
+{% extends 'index.html' %}
+{% load static %}
+{% block ss%}
+{%endblock%}
+{% block first%}
+<div style="margin-top: 40px;"></div>
+{% endblock%}
+{% block content %}
+<div class="about">
+    <div class="container">
+        <div class="aboutheading">
+            {% if messages %}
+            {% for message in messages %}
+            <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                {{ message }}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+            {% endfor %}
+            {% endif %}
+            <h2>LogIn Form</h2>
+        </div>
+        <div class="row border">
+            <div class="col-md-10 offset-md-1">
+                <div class="about-box">
+                    <form method="POST">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+                        <br>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block library%}
+{% endblock %}

@@ -1,0 +1,43 @@
+{% extends 'index.html' %}
+{% load static %}
+{% block ss%}
+{%endblock%}
+{% block first%}
+<div style="margin-top: 40px;"></div>
+{% endblock%}
+{% block content %}
+<div class="about">
+    <div class="container">
+        <div class="aboutheading">
+            <h2>User Register</h2>
+            {% if messages %}
+            {% for message in messages %}
+            <p style="color: red; font-size: 20px; font-weight: bold;">{{message}}</p>
+            {% endfor %}
+            {% endif %}
+        </div>
+        <div class="row border">
+            <div class="col-md-10 offset-md-1">
+                <div class="about-box">
+                    <form method="POST">
+                        {% csrf_token %}
+                        {{ form.as_p }}
+                        <br>
+                        <!-- <input type="submit"> -->
+                        <button class="main_bt" type="submit" style="background-color: #81256c; color: white;">
+                            Register
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+<form action="" method="POST">
+    {% csrf_token %}
+    {{form}}
+    <input type="submit">
+</form>
+{% block library%}
+{% endblock %}

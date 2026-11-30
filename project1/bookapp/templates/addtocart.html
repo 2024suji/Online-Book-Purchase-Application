@@ -1,0 +1,50 @@
+{% extends 'product_view.html'%}
+{% block shop%}
+<br><br><br>
+{% endblock %}
+{% block content %}
+<h2 class="text-center mb-4">Add to Cart</h2>
+<div class="row justify-content-center">
+    <div class="col-md-8 mb-5">
+        <div class="card shadow border-0">
+            <div class="row g-0">
+                <!-- Product Image -->
+                <div class="col-md-5">
+                    {% if product.image %}
+                    <img src="{{ product.image.url }}" class="img-fluid rounded-start" alt="{{ product.product_name }}"
+                        style="height:350px; width:100%; object-fit:contain;">
+                    {% endif %}
+                </div>
+                <!-- Product Details -->
+                <div class="col-md-5">
+                    <div class="card-body p-4">
+                        <h3 class="fw-bold">
+                            {{ product.product_name }}
+                        </h3>
+                        <h4 class="text-success mt-3">
+                            ₹{{ product.price }}
+                        </h4>
+                        <form method="POST">
+                            {% csrf_token %}
+                            <label class="form-label fw-bold">
+                                Quantity
+                            </label>
+                            {{ form.quantity }}
+                            <button type="submit" class="btn btn-outline-dark mt-3 w-100">
+                                Add to Cart
+                            </button>
+                        </form>
+                        <a href="{% url 'product_view' %}" class="btn btn-secondary mt-2 w-100">
+                            Continue Shopping
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- </div> -->
+{% endblock %}
+{% block shop2%}
+<br><br><br><br><br><br><br><br>
+{% endblock%}

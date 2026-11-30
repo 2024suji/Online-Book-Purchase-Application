@@ -1,0 +1,16 @@
+{% extends 'product_view.html'%}
+{% block shop%}
+<br><br><br>
+{% endblock %}
+{% block content %}
+<div class="container text-center mt-5">
+    <h2>Logout Successful!</h2>
+    <p>You have been logged out successfully.</p>
+    <a href="{% url 'log_view' %}" class="btn btn-primary">
+        Login Again
+    </a>
+</div>
+{% endblock%}
+{% block shop2%}
+<div style="height: 480px;"></div>
+{% endblock%}

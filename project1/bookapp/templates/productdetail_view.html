@@ -1,0 +1,32 @@
+{% extends 'product_view.html'%}
+{% block shop%}
+<br><br><br>
+{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <img src="{{product.image.url}}" width="100%">
+        </div>
+        <div class="col-md-8">
+            <h1>{{product.product_name}}</h1>
+            <p>{{product.description}}</p>
+            <h3>Price:₹ {{product.price}}</h3>
+            <p>{{product.brief_description}}</p>
+            <div class="text-center"><a class="btn btn-outline-dark mt-auto"
+                    href="{% url 'addcart_view' product.id %}">Add to Cart</a></div>
+            <h3>PRODUCT DETAILS</h3>
+____________________________________________________________________________________________________________________________
+            <h4><strong>Publication Date:</strong>{{ product.Publication_date|date:"j F Y" }}</h4>
+            <h4> <strong>Language:</strong> {{product.Language}}</h4>
+            <h4><strong>ISBN-10:</strong> {{product.ISBN_10}}</h4>
+            <h4><strong>ISBN-13:</strong>{{product.ISBN_13}}</h4>
+            <h4><strong>Reading age:</strong>{{product.Reading_age}}</h4>
+            <h4><strong> Best Sellers Rank:</strong>{{product.Best_Sellers_Rank}}</h4>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block shop2%}
+<br><br><br><br><br><br><br><br>
+{% endblock%}
