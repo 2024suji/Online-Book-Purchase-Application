@@ -33,7 +33,11 @@ SECRET_KEY = os.getenv("SECRET_KEY")
 # ALLOWED_HOSTS = []
 DEBUG = os.getenv("DEBUG", "False") == "True"
 
-ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", ".onrender.com").split(",")
+ALLOWED_HOSTS = [
+    ".onrender.com",
+    "localhost",
+    "127.0.0.1"
+]
 
 # Application definition
 
