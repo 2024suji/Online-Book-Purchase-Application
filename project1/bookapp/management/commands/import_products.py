@@ -11,7 +11,7 @@ class Command(BaseCommand):
     help = "Import language and product data from JSON files"
 
     def handle(self, *args, **options):
-        base_dir = Path(__file__).resolve().parents[4]
+        base_dir = Path(__file__).resolve().parents[3]
 
         language_file = base_dir / "languages.json"
         product_file = base_dir / "products.json"
