@@ -34,11 +34,6 @@ urlpatterns = [
     path('place/order/<int:cart_id>',views.PlaceOrderView.as_view(),name='placeorder_view'),
     path('cart/delete/<int:id>',views.CartDeleteView.as_view(),name='cartdelete_view'),
 
-
-
-
-
-
 ]
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL,
