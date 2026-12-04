@@ -1,0 +1,218 @@
+[
+{
+  "model": "bookapp.products",
+  "pk": 1,
+  "fields": {
+    "product_name": "Ettavum Priyappetta Ennodu",
+    "price": 435,
+    "Language": 1,
+    "image": "image/mala2.jpg",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions.",
+    "brief_description": "ഏറ്റവും പ്രിയപ്പെട്ട എന്നോട് ***************** Ettavum Priyappetta Ennodu : Malayalm Novel by Nimna Vijay ----------------- ************************* -------------------------- ഏറ്റവും ഇഷ്ടമുള്ള കുറച്ചുപേരുടെ പേര് പറയാൻ ആവശ്യപ്പെട്ടാൽ എത്ര പേരുകൾക്കൊടുവിലാണ് നാം നമ്മെ കുറിച്ചോർക്കുന്നത് ? എനിക്ക് എന്നെത്തെന്നെയാണ് ഏറ്റവും ഇഷ്ടം എന്നു പറയാൻ നമുക്കിപ്പോഴും കഴിയാറില്ല. അങ്ങനെ കഴിയുന്നിടത്ത് , നാം നമ്മെ സ്വയം ചേർത്തു നിർത്തുന്നിടത്തുവെച്ചാണ് സത്യത്തിൽ ജീവിതം മാറി തുടങ്ങുന്നത്.അങ്ങനെ ഒരു യാഥാർഥ്യത്തിലേക്കുള്ള യാത്രയാണ് ഈ നോവൽ. ജീവിതത്തിന്റെ എല്ലാ വൈകാരികതയും കടന്നു വരുന്ന ഈ യാത്രക്കൊടുവിൽ എനിക്ക് എന്നെയാണ് ഏറ്റവും ഇഷ്ടമെന്നു നിങ്ങൾ തിരിച്ചറിയുന്നിടത്ത് ഈ നോവൽ പൂർണമാകുന്നു. .",
+    "other": "Nimna Vijay",
+    "Publication_date": "2025-01-20",
+    "Best_Sellers_Rank": 234555,
+    "Reading_age": "‎ Customer suggested age: 15 years and up",
+    "ISBN_10": "889999",
+    "ISBN_13": "89898989"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 2,
+  "fields": {
+    "product_name": "RAM C/O ANANDHI",
+    "price": 235,
+    "Language": 1,
+    "image": "image/mala3_iHyQplz.jpg",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions",
+    "brief_description": "ചെന്നൈ നഗരം പശ്ചാത്തലമാക്കി എഴുതിയ ഫീൽ ഗുഡ് സിനിമ പോലൊരു നോവൽ. പ്രണയം, സൗഹൃദം, യാത്ര, പ്രതികാരം, രാഷ്ട്രീയം തുടങ്ങി വായനയെ രസമുള്ളതാക്കുന്ന എല്ലാ ചേരുവകളും ചേർത്തെഴുതിയ ഈ രചന അനവധി കഥകളും ട്വിസ്റ്റുകളും നിറഞ്ഞതാണ്.",
+    "other": "AKHIL P DHARMAJAN",
+    "Publication_date": "2025-03-05",
+    "Best_Sellers_Rank": 0,
+    "Reading_age": "18",
+    "ISBN_10": "8126475560",
+    "ISBN_13": "978-812647556"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 4,
+  "fields": {
+    "product_name": "ORU DESATHINTE KATHA",
+    "price": 500,
+    "Language": 1,
+    "image": "image/mala1.jpg",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions.",
+    "brief_description": "This is a collection of stories written by one of the most popular Malayalam writers. Pottekkatt has been translated into English, Italian, Russian, German and Czech, besides all major Indian languages. An Italian anthology of 'The best short stories of the World' published from Milan in 1971 included his Braanthan Naaya (Mad Dog). A collection of eleven of his short stories in Russian had a sensational sales of one hundred thousand copies in two weeks",
+    "other": "POTTEKKAT S K",
+    "Publication_date": "2021-11-10",
+    "Best_Sellers_Rank": 189000,
+    "Reading_age": "21",
+    "ISBN_10": "564321",
+    "ISBN_13": "981-545453214"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 5,
+  "fields": {
+    "product_name": "Instrumentation Engineering Handbook",
+    "price": 1344,
+    "Language": 2,
+    "image": "image/eng-1.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable",
+    "brief_description": "The objective of this Handbook is to provide the crux of Instrumentation Engineering in a concise form to help students brush up on formulae and important concepts required for GATE, ESE, PSUs and other competitive examinations. The Handbook contains all the essential formulae and important theoretical aspects of [Branch] Engineering, offering a much-needed revision aid and study guide before exams. Its specific presentation style helps readers recall concepts quickly and easily. The book covers the syllabus of GATE, UPSC Engineering Services (ESE) and other competitive exams. Special \"Notes\" are included throughout to emphasize key content and aid quick recall in a short span of time. Quick tricks have also been added to help save time during preparation. Any error in printing, calculations, or concepts pointed out by readers will be acknowledged with thanks by MADE EASY.  Key Features:  Covers complete syllabus for GATE, ESE, and PSU exams All essential formulae and concepts in one concise handbook Ideal for quick revision before exams Special \"Notes\" to highlight important points for fast recall Quick tricks included to save valuable exam time Compact and exam-focused presentation for easy reference Errors, if any, acknowledged and corrected by MADE EASY",
+    "other": "MADE EASY Team",
+    "Publication_date": "2026-01-06",
+    "Best_Sellers_Rank": 1564664,
+    "Reading_age": "21",
+    "ISBN_10": "232323",
+    "ISBN_13": "912-89894352"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 6,
+  "fields": {
+    "product_name": "GATE-2027: Instrumentation Engineering Previous Year Solved Papers",
+    "price": 1200,
+    "Language": 2,
+    "image": "image/eng-2.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable",
+    "brief_description": "The new edition of GATE 2027: Instrumentation Engineering compiles solved papers from the past 30 years, fully revised and organized into topic-wise sections with clear, step-by-step solutions accessible even to beginners.  30 Years of Solved Papers: Comprehensive topic-wise coverage of the current syllabus. Analytical Preparation: Each subject starts with previous-paper analysis for key concept mastery. PSU-Ready: Equally beneficial for PSU and other competitive exam aspirants.",
+    "other": "MADE EASY Team",
+    "Publication_date": "2026-01-01",
+    "Best_Sellers_Rank": 94593,
+    "Reading_age": "15 years and up",
+    "ISBN_10": "936202849",
+    "ISBN_13": "978-936202849"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 7,
+  "fields": {
+    "product_name": "Basic Electronics Simplified: A Beginner’s Guide to Understanding Everyday Electronics",
+    "price": 344,
+    "Language": 2,
+    "image": "image/eng-3.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable",
+    "brief_description": "Basic Electronics Simplified: A Beginner's Guide to Understanding Everyday Electronics is a clear, practical, and easy-to-understand introduction to the world of electronics, specially designed for students up to the tenth standard and general readers with no prior technical background.In a world filled with electronic devices, understanding how they work is no longer optional-it is essential. This book breaks down complex concepts into simple, relatable explanations, helping readers build a strong foundation in electricity and electronics without the burden of heavy mathematics or technical jargon.Starting with the basics of electric current, voltage, and resistance, the book gradually introduces essential components such as resistors, capacitors, diodes, and transistors. It explains how circuits work, how electronic devices function, and how electricity is measured and controlled.What makes this book unique is its step-by-step approach, supported by:Clear explanations in simple language Practical examples from everyday life Easy-to-follow diagrams Hands-on projects to reinforce learning The book also emphasizes safety practices, ensuring that readers learn to handle electrical and electronic systems responsibly.Whether you are a student, a beginner, or simply curious about how modern devices work, this book serves as a reliable guide to understanding the fundamentals of electronics with confidence.",
+    "other": "M K Devidasan",
+    "Publication_date": "2026-05-21",
+    "Best_Sellers_Rank": 63113,
+    "Reading_age": "18",
+    "ISBN_10": "454333",
+    "ISBN_13": "979-890479392"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 8,
+  "fields": {
+    "product_name": "The Digital Wealth Matrix: Capital Allocation, Passive Portfolio Engineering, and Exit Strategies fo",
+    "price": 500,
+    "Language": 2,
+    "image": "image/eng-4.jpg",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable",
+    "brief_description": "High monthly revenue is not real wealth. If your digital business stops paying you the moment you step away, you do not own an asset-you own an exhausting high-paying job. The Digital Wealth Matrix reveals the exact financial engineering playbook modern internet founders use to convert volatile online earnings into enduring, multi-generational wealth. Whether you run a SaaS company, e-commerce brand, agency, or content community, this comprehensive guide shows you how to build, defend, and liquidate your digital ventures for life-changing sums. Inside, you will discover: - How to escape the cash flow trap by turning automated revenue into resilient enterprise equity. - Strategic corporate entity architecture and international tax optimization to protect your earnings. - Step-by-step frameworks to build autonomous operating systems that run without you. - Capital allocation models that convert digital yield into hard real assets and liquid index portfolios. - Complete exit strategies to master operational due diligence, negotiate LOIs, and maximize valuation. - Post-sale wealth preservation protocols modeled after elite modern family offices. Do not let your hard-won digital cash flow evaporate into lifestyle creep. Secure your sovereign freedom and build permanent wealth by getting your copy today. Read more",
+    "other": "J Spamonie",
+    "Publication_date": "2026-11-01",
+    "Best_Sellers_Rank": 122222,
+    "Reading_age": "21",
+    "ISBN_10": "6767543333",
+    "ISBN_13": "9867543222"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 9,
+  "fields": {
+    "product_name": "YCT RRB JE CIVIL ENGINEERING AND ALLIED ENGINEERING",
+    "price": 730,
+    "Language": 2,
+    "image": "image/eng-5.jpg",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and",
+    "brief_description": "YCT RRB JE Civil Engineering and Allied Engineering is a comprehensive preparation book designed for candidates preparing for the Railway Recruitment Board Junior Engineer (RRB JE) examination. It covers important Civil and Allied Engineering topics with previous-year solved questions and objective-type practice questions. This book helps students strengthen their technical knowledge, improve problem-solving skills, and prepare effectively for the RRB JE examination.",
+    "other": "Youth Competition Times",
+    "Publication_date": "2026-08-31",
+    "Best_Sellers_Rank": 4480,
+    "Reading_age": "18 years and up",
+    "ISBN_10": "9345633",
+    "ISBN_13": "923453"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 10,
+  "fields": {
+    "product_name": "RRB JE ELECTRICAL AND ALLIED ENGINEERING CHAPTERWISE SOLVED PAPERS HINDI MEDIUM 2026",
+    "price": 1200,
+    "Language": 3,
+    "image": "image/hindi1.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and",
+    "brief_description": "HINDI MEDIUM 2026 brief description               RRB JE Electrical and Allied Engineering Chapterwise Solved Papers Hindi Medium 2026 is a comprehensive preparation book for candidates appearing for the Railway Recruitment Board Junior Engineer (RRB JE) Stage-II examination. It contains chapterwise solved previous-year questions and objective-type practice questions covering important Electrical and Allied Engineering topics such as Basic Electrical Engineering, Electrical Machines, Transformers, Power Systems, Control Systems, and Power Electronics. This book helps students improve technical knowledge, understand exam patterns, and strengthen their problem-solving skills.",
+    "other": "Youth Competition Times",
+    "Publication_date": "2026-08-31",
+    "Best_Sellers_Rank": 30380,
+    "Reading_age": "‎ 18 years and up",
+    "ISBN_10": "934555",
+    "ISBN_13": "923344"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 11,
+  "fields": {
+    "product_name": "QUALITY AND RELIABILITY ENGINEERING (Final Year (B.E.) Degree Course In Mechanical Engineering Semes",
+    "price": 676,
+    "Language": 2,
+    "image": "image/eng-6.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and",
+    "brief_description": "Unit I : Introduction to Quality and Quality Tools - Unit II : Statistical Quality Control - Unit III : Fundamental Concepts of Reliability - Unit IV : System Reliability and Allocation Techniques - Unit V : Reliability in Design and Development - Unit VI : Reliability Testing and Management - Model Question Papers",
+    "other": "Vivekanand A. Naikwadi",
+    "Publication_date": "2026-04-07",
+    "Best_Sellers_Rank": 526778,
+    "Reading_age": "14 years and up",
+    "ISBN_10": "9876543",
+    "ISBN_13": "90908765"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 12,
+  "fields": {
+    "product_name": "AATHREYAKAM",
+    "price": 432,
+    "Language": 1,
+    "image": "image/mala5.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and…",
+    "brief_description": "ഇതിഹാസങ്ങളിലൊരിടത്തും സ്ഥാനപ്പെട്ടിട്ടില്ലാത്ത, ക്ഷാത്രനാഗരികതയ്ക്ക് അപരിചിതമായ ആത്രേയകം എന്ന അജ്ഞാതദേശം. രാജദ്രോഹികളും അജ്ഞാതശവങ്ങളും അശരണരും രോഗികളുമെല്ലാം കൊണ്ടുതള്ളപ്പെടുന്ന, ഔഷധഗന്ധം ആധാരശ്രുതിയായ ആത്രേയകത്തിലേക്ക്് അഭയംതേടി എത്തിച്ചേരുന്ന നിരമിത്രന്‍ എന്ന അനാഥയുവത്വം. പൗരുഷത്തിന്റെ ഘോഷാക്ഷരങ്ങളുച്ചരിക്കുമ്പോള്‍ എപ്പോഴും പിഴച്ചുപോകുന്ന, ജന്മഫലത്താല്‍ രാജമുദ്രകള്‍ മാഞ്ഞുതുടങ്ങിയ ആ അത്യപൂര്‍വ്വ കഥാപാത്രത്തെ മുന്‍നിര്‍ത്തി, ധര്‍മ്മാധര്‍മ്മങ്ങളും പാപപുണ്യങ്ങളുമെല്ലാം പലയളവില്‍ പകുത്തെടുക്കപ്പെടുന്ന ജീവിതമെന്ന പ്രഹേളികയെ പുത്തനായി വ്യാഖ്യാനിക്കുന്ന രചന. കൊന്നും വെന്നും കീഴടക്കുന്നത് സ്വന്തം നിഴലിനെത്തന്നെയാണെന്ന ഉള്‍ക്കാഴ്ചയിലൂടെ ജയം എന്ന വാക്കിന്റെ അര്‍ത്ഥത്തെ അട്ടിമറിക്കുന്ന ഈ കൃതി രാജ്യങ്ങള്‍ തമ്മിലും മനുഷ്യര്‍ക്കിടയിലുമുള്ള സങ്കീര്‍ണ്ണബന്ധങ്ങളുടെ പൊരുളന്വേഷിക്കുകയും ചെയ്യുന്നു. ആര്‍. രാജശ്രീയുടെ ഏറ്റവും പുതിയ നോവല്‍",
+    "other": "RAJASREE R",
+    "Publication_date": "2025-05-06",
+    "Best_Sellers_Rank": 2567,
+    "Reading_age": "18",
+    "ISBN_10": "935962557",
+    "ISBN_13": "978-935962557"
+  }
+},
+{
+  "model": "bookapp.products",
+  "pk": 13,
+  "fields": {
+    "product_name": "Measurement and Instrumentation for GTU 24 Course (V - ELECTRICAL - BE05009031)",
+    "price": 1233,
+    "Language": 2,
+    "image": "image/eng7.webp",
+    "description": "Cashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and Amazon business transactions. DetailsCashback: Get 5% back with Amazon Pay ICICI Bank credit card for Prime members. 3% back for others. Not applicable on EMI orders and…",
+    "brief_description": "Syllabus Measurement and Instrumentation - (BE05009031) Total Credits Assessment Pattern and Marks Total Marks Theory Tutorial / Practical 3 ESE (E) PA (M) PA (I) PBL (I) ESE (V) 70 30 20 30 50 200 Unit No. Content 1. Concepts of Measurement : Measurement System, Classification of instrument system, Methods of Measurement, Static Characteristics like accuracy, precision, sensitivity, linearity, range, reproducibility, drift, threshold, dead zone etc. Dynamic Characteristics like speed of response, fidelity overshoot etc., Measurement Standards, Errors in measurement, Basic statistical evaluation of measurement data and errors - mean, standard deviation, Six sigma estimation, AI-based error correction.",
+    "other": "Uday A. Bakshi",
+    "Publication_date": "2026-09-02",
+    "Best_Sellers_Rank": 78734,
+    "Reading_age": "18 years and up",
+    "ISBN_10": "9365210283",
+    "ISBN_13": "978-936521028"
+  }
+}
+]
