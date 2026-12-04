@@ -1,0 +1,26 @@
+[
+{
+  "model": "bookapp.language",
+  "pk": 1,
+  "fields": {
+    "Language": "Malayalam",
+    "is_active": true
+  }
+},
+{
+  "model": "bookapp.language",
+  "pk": 2,
+  "fields": {
+    "Language": "English",
+    "is_active": true
+  }
+},
+{
+  "model": "bookapp.language",
+  "pk": 3,
+  "fields": {
+    "Language": "Hindi",
+    "is_active": true
+  }
+}
+]
