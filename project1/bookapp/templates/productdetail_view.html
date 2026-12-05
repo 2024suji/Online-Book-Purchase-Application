@@ -1,4 +1,5 @@
 {% extends 'product_view.html'%}
+{% load static %}
 {% block shop%}
 <br><br><br>
 {% endblock %}
@@ -6,7 +7,7 @@
 <div class="container">
     <div class="row">
         <div class="col-md-4">
-            <img src="{{product.image.url}}" width="100%">
+         <img src="{% static product.image.name %}" width="100%">
         </div>
         <div class="col-md-8">
             <h1>{{product.product_name}}</h1>
