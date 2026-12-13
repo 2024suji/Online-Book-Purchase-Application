@@ -149,18 +149,18 @@ class PlaceOrderView(View):
             email=email
         )
 
-        send_mail(
-            "confirmation",
-            "order placed successfully!",
-            settings.EMAIL_HOST_USER,
-            [email]
-        )
-
         cart.status = 'order-placed'
         cart.save()
 
-        return redirect('home')
+        send_mail(
+            "Order Confirmation",
+            "Your order has been placed successfully!",
+            settings.EMAIL_HOST_USER,
+            [email],
+            fail_silently=False
+        )
 
+        return redirect('home')
 
 # Cart Delete
 class CartDeleteView(View):
